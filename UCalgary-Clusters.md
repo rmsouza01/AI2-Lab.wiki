@@ -20,8 +20,12 @@ Now that you are at the UCalgary network, we will connect to the cluster.
  
 Open a terminal window (this works for Linux and Mac computers but should be similar for Windows computers). To connect to the cluster:
 
-- ssh <user_name>@arc.ucalgary.ca (If connecting to the ARC cluster)
-- ssh <user_name>@talc.ucalgary.ca (If connecting to the TALC cluster)
+- ```console
+foo@bar:~$ ssh <user_name>@arc.ucalgary.ca
+``` (If connecting to the ARC cluster)
+- ```console
+foo@bar:~$ ssh <user_name>@talc.ucalgary.ca
+``` (If connecting to the TALC cluster)
 
 The user name is the same as your UCalgary email address. You will be asked to type your password, which is also the same as your UCalgary password. If successful, you should get a message in the terminal saying that you are connected to the cluster. The cluster runs on a Linux system, so it is good to learn how to use the command line. This is an awesome and freely available book to help you with that: [The Linux Command Line](http://linuxcommand.org/tlcl.php).
 
