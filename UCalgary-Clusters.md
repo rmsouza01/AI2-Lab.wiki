@@ -60,7 +60,7 @@ and vice-versa:
 foo@bar:~$ scp <user_name>@arc.ucalgary.ca:<path_to_file_cluster> <path_to_copy_file_local>
 ```
 
-If you want to copy not just a single file, but an entire folder, use the option **-R** after.
+If you want to copy not just a single file, but an entire folder, use the option **-R**.
 
 
 
