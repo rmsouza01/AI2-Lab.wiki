@@ -1,2 +1,2 @@
-Home
-UCalgary Clusters
+- [Home](https://github.com/rmsouza01/AI2-Lab/wiki)
+- [UCalgary Clusters](https://github.com/rmsouza01/AI2-Lab/wiki/UCalgary-Clusters)
