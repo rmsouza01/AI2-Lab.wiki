@@ -18,11 +18,26 @@ Now that you are at the UCalgary network, we will connect to the cluster.
 
 ### Using Terminal/PowerShell
  
-Open a terminal window (this works for Linux and Mac computers, but should be similar for Windows computers). To connect to the cluster:
+Open a terminal window (this works for Linux and Mac computers but should be similar for Windows computers). To connect to the cluster:
 
 - ssh <user_name>@arc.ucalgary.ca (If connecting to the ARC cluster)
 - ssh <user_name>@talc.ucalgary.ca (If connecting to the TALC cluster)
 
 The user name is the same as your UCalgary email address. You will be asked to type your password, which is also the same as your UCalgary password. If successful, you should get a message in the terminal saying that you are connected to the cluster. The cluster runs on a Linux system, so it is good to learn how to use the command line. This is an awesome and freely available book to help you with that: [The Linux Command Line](http://linuxcommand.org/tlcl.php).
 
-###
+### Using an ssh client
+
+There are many ssh (*secure shell*) clients that you can use to connect to the UCalgary clusters. They often provide a graphical interface that may be easier to use, especially for users that have little command-line experience.  Please check some options below. They should all be relatively easy to use.
+
+- [MobaXTerm](https://docs.computecanada.ca/wiki/Connecting_with_MobaXTerm) (**recommended**)
+- [FileZilla](https://filezilla-project.org/)
+- [WinSCP](https://winscp.net/eng/index.php)
+
+
+## Transferring data to and from the cluster
+
+Transferring data to and from the cluster using an ssh client graphical interface is as easy as dragging files across folders. In this sections, we will cover how to use scp (*secure copy*)  command to move the data using the terminal. The basic command is:
+
+```console
+foo@bar:~$ scp [options] source destination
+```
