@@ -1,6 +1,8 @@
 - [Home](https://github.com/rmsouza01/AI2-Lab/wiki)
 - [UCalgary Clusters](https://github.com/rmsouza01/AI2-Lab/wiki/UCalgary-Clusters)
+- [Submitting clusters jobs](Submitting cluster jobs)
 - [Virtual Environments](https://github.com/rmsouza01/AI2-Lab/wiki/Setting-up-a-virtual-environment-in-the-cluster)
 - [Running Containers](https://github.com/rmsouza01/AI2-Lab/wiki/%23-Running-containers)
 - [FSL](https://github.com/rmsouza01/AI2-Lab/wiki/FSL)
 - [FreeSurfer](https://github.com/rmsouza01/AI2-Lab/wiki/FreeSurfer)
+- [GitHub Cheat sheet](https://github.com/rmsouza01/AI2-Lab/wiki/GitHub)
