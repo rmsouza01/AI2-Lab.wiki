@@ -1,1 +1,0 @@
-# The University of Calgary VPN Client
