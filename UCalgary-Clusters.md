@@ -52,15 +52,14 @@ foo@bar:~$ scp [options] source destination
 Copying a file from your computer to the ARC cluster:
 
 ```console
-foo@bar:~$ scp <path_to_file_local> <user_name>@arc.ucalgary.ca:<path_to_copy_file_cluster>
+foo@bar:~$ scp <path_to_file_local> <user_name>@arc-dtn.ucalgary.ca:<path_to_copy_file_cluster>
 ```
 
 and vice-versa:
 ```console
-foo@bar:~$ scp <user_name>@arc.ucalgary.ca:<path_to_file_cluster> <path_to_copy_file_local>
+foo@bar:~$ scp <user_name>@arc-dtn.ucalgary.ca:<path_to_file_cluster> <path_to_copy_file_local>
 ```
 
-If you want to copy not just a single file, but an entire folder, use the option **-R**.
+If you want to copy not just a single file, but an entire folder, use the option **-r**.
 
-
-
+For performance and resource reasons, file transfers should be performed on the data transfer node **arc-dtn.ucalgary.ca** rather than on the ARC login node. 
