@@ -10,4 +10,12 @@ In this tutorial, we will teach you three processing recipes:
 
 3. Convert FS's segmentation masks back to native space and Nift file format.
 
- 
+## Batch processing using the *recon-all* command
+
+In our GitHub repository, we have a slurm script named [https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/freesurfer_nifti.slurm](freesurfer_nifti.slurm) that details part of the procedure, such as setting paths and typing the proper FS commands that you want to run.
+
+The main thing for batch processing is creating a text file where each line contains the file path of all the files that we want to process.
+
+
+![](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/subjects_list.png)
+
