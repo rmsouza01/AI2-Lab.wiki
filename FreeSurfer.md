@@ -12,7 +12,7 @@ In this tutorial, we will teach you three processing recipes:
 
 ## Batch processing using the *recon-all* command
 
-In our GitHub repository, we have a slurm script named [https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/freesurfer_nifti.slurm](freesurfer_nifti.slurm) that details part of the procedure, such as setting paths and typing the proper FS commands that you want to run.
+In our GitHub repository, we have a slurm script named [freesurfer_nifti.slurm](https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/freesurfer_nifti.slurm) that details part of the procedure, such as setting paths and typing the proper FS commands that you want to run.
 
 The main thing for batch processing is creating a text file where each line contains the file path of all the files that we want to process. In this tutorial, we assume that you have copied all the files that you want to process and are connected to the ARC cluster. Let's look at how to do this through the following example illustrating a folder and file structure.
 
@@ -41,7 +41,7 @@ The command *sbatch* submits the job and the input **--array** specifies the lin
 
 ## Generate a spreadsheet with volumetric measurements
 
-After we have processed all the files we wanted to process using *recon-all*, it is time to extract measurements, such as volumes and cortical thicknesses from these processes. In our GitHub repository, we have a slurm script named [https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/extract_aseg_stats.slurm](extract_aseg_stats.slurm) that details part of the procedure, such as setting paths and typing the proper FS commands that you want to run to extract the measurements that you want to extract.
+After we have processed all the files we wanted to process using *recon-all*, it is time to extract measurements, such as volumes and cortical thicknesses from these processes. In our GitHub repository, we have a slurm script named [extract_aseg_stats.slurm](https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/extract_aseg_stats.slurm) that details part of the procedure, such as setting paths and typing the proper FS commands that you want to run to extract the measurements that you want to extract.
 
 
 Now, all we need to do is submit the job to the cluster. Go to the path where the script is located and type into the terminal:
@@ -56,7 +56,7 @@ foo@bar:~$ sbatch extract_aseg_stats.slurm
 Another useful recipe is to convert FS's results back to a more friendly format, such as nifti (FS has its own file format *.mgz*), and back to the native space of the input image (FS registers the input image at the start of *recon-all*).
 
 
-In our GitHub repository, we have a slurm script named [https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/back2native_nifti.slurm](back2native_nifti.slurm) that details part of the procedure, such as setting paths, the files you want to convert back to native space and a specific file format and typing the proper FS commands in this script.
+In our GitHub repository, we have a slurm script named [back2native_nifti.slurm](https://github.com/rmsouza01/AI2-Lab/blob/main/Cluster/Freesurfer/back2native_nifti.slurm) that details part of the procedure, such as setting paths, the files you want to convert back to native space and a specific file format and typing the proper FS commands in this script.
 
 
 Now, all we need to do is submit the job to the cluster. Go to the path where the script is located and type into the terminal:
