@@ -26,7 +26,8 @@ foo@bar:~$ touch subjects_list.txt
 foo@bar:~$ ls /work/harris_lab/roberto/Scans/*/*.nii.gz > subjects_list.txt
 
 
+```
+
 ![](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/subjects_list02.png)
 
 
-```
