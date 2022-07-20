@@ -9,3 +9,7 @@ The Python programming language was created in 1991. It is an interpreted, high-
 - **General-purpose**: Python is used across multiple domains, such as backend web development, scientific computing, data analysis, and machine learning.
 
 Python comes installed by default on many operational systems (OS), such as Linux and Mac OS.
+
+## Managing Python Packages
+
+There are a number o freely available Python packages that are useful for a number of different domains. In this course, we focus mostly on the functions that come natively with Python, but we will also discuss the *Numerical Python* ([NumPy](https://numpy.org/)) library, which is used to process multi-dimensional arrays, and [*matplotlib*](https://matplotlib.org/), which is used  for creating static, animated, and interactive visualizations in Python
