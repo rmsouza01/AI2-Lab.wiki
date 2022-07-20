@@ -12,4 +12,9 @@ Python comes installed by default on many operational systems (OS), such as Linu
 
 ## Managing Python Packages
 
-There are a number o freely available Python packages that are useful for a number of different domains. In this course, we focus mostly on the functions that come natively with Python, but we will also discuss the *Numerical Python* ([NumPy](https://numpy.org/)) library, which is used to process multi-dimensional arrays, and [*matplotlib*](https://matplotlib.org/), which is used  for creating static, animated, and interactive visualizations in Python
+There are a number o freely available Python packages that are useful for a number of different domains. In this course, we focus mostly on the functions that come natively with Python, but we will also discuss the *Numerical Python* ([NumPy](https://numpy.org/)) library, which is used to process multi-dimensional arrays, and [*matplotlib*](https://matplotlib.org/), which is used for creating static, animated, and interactive visualizations.
+
+There are two main tools for managing Python packages: [*pip*](https://pypi.org/project/pip/) and *conda*
+
+
+
