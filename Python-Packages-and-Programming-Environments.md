@@ -33,7 +33,9 @@ It is very common to work on multiple Python projects, which may have different 
 Having one new virtual environment for every Python project you work on is generally recommended. So the dependencies of every project are isolated from the system (*i.e.,* not in the global Python installation that comes in Linux and Mac computers) and each other. With *pip*, you can install a module named [*virtualenv*](https://virtualenv.pypa.io/en/latest/), which is a tool to create isolated Python environments. *virtualenv* creates a folder which contains all the necessary executables to use the packages that a Python project would need. With *conda*, you have a built-in module to create virtual environments ([link](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)). 
 
 
-## Programming Environments
+## Programming Environments and Extensions
+
+An integrated development environment (IDE) is a software application that provides a place for computer programmers to develop software efficiently. An IDE often has at least a source code editor and a debugger. IDEs often allow you to install extensions meant to make your life as a programmer easier. For example, in this class, you are learning Python programming, and you are programming using your own local computer. You can install extensions to allow you to code using other programming languages, or you may want to run your code on a remote server (i.e., the cloud). For that effect, you can install an ssh extension ([secure shell[(https://www.ssh.com/)), to access the remote server from your locally installed IDE.
 
 - [PyCharm](https://www.jetbrains.com/pycharm/): A powerful Python IDE (*Integrated Development Environment*). Students can get a free license!
 - [Visual Studio Code](https://code.visualstudio.com/): Another powerful IDE with a Python extension.
