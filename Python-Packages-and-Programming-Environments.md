@@ -1,4 +1,4 @@
-# Python Packages and Programming Environments
+# Python Packages, Programming Environments, and Extensions
 
 The Python programming language was created in 1991. It is an interpreted, high-level, and general-purpose programming language. Let's discuss what this means:
 
@@ -24,4 +24,16 @@ foo@bar:~$ pip install <package name>
 foo@bar:~$ conda install <package name>
 ```
 
+*pip* only installs Python packages that are available in the Python Package Index([PyPI](https://pypi.org/)). *conda* on the other hand can install not just Python packages but Python itself, executable files and other third-party software. *conda* searches [conda-forge](https://conda-forge.org/) for the software it is going to install.
 
+## Virtual Environments
+
+It is very common to work on multiple Python projects, which may have different package requirements. For example, project A requires package X version 1.0, while project B requires the same package but version 2.0. A virtual environment is a tool that helps to keep dependencies required by different projects separate by creating isolated Python virtual environments for them. 
+
+Having one new virtual environment for every Python project you work on is generally recommended. So the dependencies of every project are isolated from the system (*i.e.,* not in the global Python installation that comes in Linux and Mac computers) and each other. With *pip*, you can install a module named [*virtualenv*](https://virtualenv.pypa.io/en/latest/), which is a tool to create isolated Python environments. *virtualenv* creates a folder which contains all the necessary executables to use the packages that a Python project would need. With *conda*, you have a built-in module to create virtual environments ([link](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)). 
+
+
+## Programming Environments
+
+- [PyCharm](https://www.jetbrains.com/pycharm/): A powerful Python IDE (*Integrated Development Environment*). Students can get a free license!
+- [Visual Studio Code](https://code.visualstudio.com/): Another powerful IDE with a Python extension.
