@@ -17,11 +17,11 @@ There are a number o freely available Python packages that are useful for a numb
 There are two main tools for managing Python packages: [*pip*](https://pypi.org/project/pip/) and [*conda*](https://docs.conda.io/en/latest/). Installing a package is as simple as typing:
 
 ```console
-foo@bar:~$ pip install <package number>
+foo@bar:~$ pip install <package name>
 ```
 
 ```console
-foo@bar:~$ conda install <package number>
+foo@bar:~$ conda install <package name>
 ```
 
 
