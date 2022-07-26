@@ -1,22 +1,23 @@
-# Python Packages and Programming Environments, 
+# Python Packages and Programming Environments
 
 Python comes installed by default on many operational systems (OS), such as Linux and Mac OS. You can also install it using software distributions like [Anaconda](https://www.anaconda.com/) and [Miniconda](https://docs.conda.io/en/latest/miniconda.html). There are other software distribution options, but Anaconda and Miniconda are very popular, especially in the data science community. Anaconda comes with over 150 data science packages, whereas Miniconda comes with a handful of the most commonly used libraries for data science applications.
 
 ## Managing Python Packages
 
-There are a number o freely available Python packages that are useful for a number of different domains. In this course, we focus mostly on the functions that come natively with Python, but we will also discuss the *Numerical Python* ([NumPy](https://numpy.org/)) library, which is used to process multi-dimensional arrays efficiently, and [*matplotlib*](https://matplotlib.org/), which is used for creating static, animated, and interactive visualizations.
+There are a number o freely available Python packages that are useful for a number of different domains. In this course, we focus mostly on the packages and functionalities that come natively with Python, but we will also discuss the *Numerical Python* ([NumPy](https://numpy.org/)) library, which is used to process multi-dimensional arrays efficiently, and [*matplotlib*](https://matplotlib.org/), which is used for creating static, animated, and interactive visualizations.
 
 There are two main tools for managing Python packages: [*pip*](https://pypi.org/project/pip/) and [*conda*](https://docs.conda.io/en/latest/) (do not confuse it with [Anaconda](https://www.anaconda.com/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html)). Installing a package is as simple as opening a command terminal window and typing:
 
 ```console
 rmsouza@bar:~$ pip install <package name>
 ```
+or
 
 ```console
 rmsouza@bar:~$ conda install <package name>
 ```
 
-*pip* only installs Python packages that are available in the Python Package Index([PyPI](https://pypi.org/)). *conda* on the other hand can install not just Python packages but Python itself, executable files and other third-party software. *conda* searches [conda-forge](https://conda-forge.org/) for the software it is going to install.
+*pip* only installs Python packages that are available in the Python Package Index([PyPI](https://pypi.org/)). *conda* on the other hand can install not just Python packages but Python itself, executable files and other third-party software. *conda* searches [conda-forge](https://conda-forge.org/) for the software it is going to install. *conda-forge* offers a relatively smaller number of third-party Python packages, but all the main ones should be available there.
 
 ## Virtual Environments
 
@@ -28,11 +29,23 @@ Having one new virtual environment for every Python project you work on is gener
 ## Programming Environments and Extensions
 
 ### Integrated Development Environment (IDE)
-An integrated development environment (IDE) is a software application that provides a place for computer programmers to develop software efficiently. An IDE often has at least a source code editor and a debugger. IDEs often allow you to install extensions to make your life as a programmer easier. For example, in this class, you are learning Python programming, and you are programming using your own local computer. You can install extensions to allow you to code using other programming languages, or you may want to run your code on a remote server (i.e., the cloud). For that effect, you can install an ssh extension ([secure shell](https://www.ssh.com/)) to access the remote server from your locally installed IDE. There are extensions that help you format your code according to the style guide for Python code ([PEP8](https://peps.python.org/pep-0008/)), there are extensions to help you find Python syntax mistakes or to auto-complete as you type your code to become more efficient. Finally, another important extension is the Git extension that allows you to manage and keep track of your source code history. [GitHub](https://github.com/) is a cloud-based hosting service that lets you manage Git repositories. 
+An integrated development environment (IDE) is a software application that provides a place for computer programmers to develop software efficiently. An IDE often has at least a source code editor and a debugger. IDEs often allow you to install extensions to make your life as a programmer easier. For example, in this class, you are learning Python programming, and you are programming using your own local computer. You can install extensions to allow you to code using other programming languages, or you may want to run your code on a remote server (i.e., the cloud). For that effect, you can install an ssh extension ([secure shell](https://www.ssh.com/)) to access the remote server from your locally installed IDE. There are extensions that help you format your code according to the style guide for Python code ([PEP8](https://peps.python.org/pep-0008/)), there are extensions to help you find Python syntax mistakes or to auto-complete as you type your code to become more efficient. Finally, another important extension is the Git extension which allows you to manage and keep track of your source code history. [GitHub](https://github.com/) is a popular, cloud-based hosting service that lets you manage Git repositories. All these extensions may seem overwhelming at first. For this course, it is good for you to know that they exist, but our focus will be on learning the Python programming language. Proficiency will all these extensions to increase the quality of your code and to helo you become a better programmer will come with time and experience. 
 
-There are many IDEs that you can use for Pythin programming, we recommend the following two options below:
-- [PyCharm](https://www.jetbrains.com/pycharm/): A powerful, multiplatform Python IDE (*Integrated Development Environment*). As an UCalgary, you can get a free license! PyCharm was designed for Python programmers.
-- [Visual Studio Code](https://code.visualstudio.com/): Another powerful, multiplatform IDE with a rich set of extensions, including a Python extension. It is recommende if you will be dealing with projects across multiple programming languages.
+There are many IDEs that you can use for Python programming, we recommend the following two options below:
+
+- [PyCharm](https://www.jetbrains.com/pycharm/): A powerful, multiplatform Python IDE (*Integrated Development Environment*). As an UCalgary student, you can get a free license! PyCharm was designed for coding in Python.
+- [Visual Studio Code](https://code.visualstudio.com/): Another powerful, multiplatform IDE with a rich set of extensions, including a Python extension. It is recommended if you will be dealing with projects across multiple programming languages.
+
+Both *Pycharm* and *Visual Studio Code* graphical interfaces are very similar graphical interfaces.
+
+![PyCharm](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/pycharm.png)
+
+
+![Visual Studio Code](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/vscode.png)
+
+
+
+
 
 
 ## Jupyter-notebooks
