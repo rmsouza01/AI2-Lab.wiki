@@ -74,14 +74,14 @@ Since you are in your first year and this might be your first programming course
 - [pip](https://pypi.org/project/pip/) 
 - [conda](https://docs.conda.io/en/latest/)
 
-## IDEs
+### IDEs
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
-## Virtual Environment Managers
+### Virtual Environment Managers
 - [virtualenv](https://virtualenv.pypa.io/en/latest/)
 - [With conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
-## Jupyter Notebook
+### Jupyter Notebook
 - [Jupyter Notebook](https://jupyter.org/)
 - [google COLAB](https://colab.research.google.com/)
