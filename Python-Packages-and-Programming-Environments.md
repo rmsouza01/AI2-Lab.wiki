@@ -41,18 +41,25 @@ Both *Pycharm* and *Visual Studio Code* graphical interfaces are very similar gr
 ![PyCharm](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/pycharm.png)
 **PyCharm**
 
-**PyCharm**
-
 ![Visual Studio Code](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/vscode.png)
 
 **Visual Studio Code**
 
+## Jupyter Notebooks
+
+[Jupyter Notebook](https://jupyter.org/) is an open-source web application that you can use to create and share documents that contain live code, Python in particular, equations, visualizations, and text. It is often used for educational purposes due to its interactive computing and possibility to alternate between text and code capabilities.
+
+Jupyter Notebook can be easily installed using either *pip* or *conda*. The Jupyter Notebook graphical interface is shown below.
 
 
+![Jupyter Notebook](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/jupyter.png)
+**Jupyter Notebook**
 
-## Jupyter-notebooks
 
+If you have a Google email account (e.g., gmail), you will have access to [google COLAB](https://colab.research.google.com/) for free. Google COLAB gives you similar functionalities compared to Jupyter Notebook, but it is cloud-based, and Jupyter is not. This means that if you work in Google COLAB, you do not have to worry about downloading and installing anything to your hardware. All the Python packages you need for this course are already installed there, so if you do not want to worry about installing Python, virtual environments, IDEs, and managing packages, Google COLAB is a great free resource to start learning how to code in Python!
 
-### Google COLAB
+## Summary
 
-requires a Google email account
+We covered different ways to install Python (e.g., *Anaconda* and *Miniconda*) and manage Python packages (*pip* and *conda*). We also explained that setting up a separate virtual environment for each project is a good way to manage different package versions across your projects. We also covered some IDE options that allow you to install extensions to improve your Python code and increase your productivity. 
+
+Since you are in your first year and this might be your first programming course, starting with the Jupyter Notebook environment either installed in your computer or available online through [google COLAB](https://colab.research.google.com/) is a good option. After getting some experience with Python, yo can work your way up to using more sophisticated IDEs and extensions.
