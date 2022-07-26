@@ -47,7 +47,7 @@ Both *Pycharm* and *Visual Studio Code* graphical interfaces are very similar gr
 
 ## Jupyter Notebooks
 
-[Jupyter Notebook](https://jupyter.org/) is an open-source web application that you can use to create and share documents that contain live code, Python in particular, equations, visualizations, and text. It is often used for educational purposes due to its interactive computing and possibility to alternate between text and code capabilities.
+[Jupyter Notebook](https://jupyter.org/) is an open-source web application that you can use to create and share documents that contain live code, Python in particular, equations, visualizations, and text. It is often used for educational purposes due to its interactive computing and the possibility to alternate between text and code.
 
 Jupyter Notebook can be easily installed using either *pip* or *conda*. The Jupyter Notebook graphical interface is shown below.
 
@@ -63,3 +63,25 @@ If you have a Google email account (e.g., gmail), you will have access to [googl
 We covered different ways to install Python (e.g., *Anaconda* and *Miniconda*) and manage Python packages (*pip* and *conda*). We also explained that setting up a separate virtual environment for each project is a good way to manage different package versions across your projects. We also covered some IDE options that allow you to install extensions to improve your Python code and increase your productivity. 
 
 Since you are in your first year and this might be your first programming course, starting with the Jupyter Notebook environment either installed on your computer or available online through [google COLAB](https://colab.research.google.com/) is a good option. After getting some experience with Python, you can work your way up to using more sophisticated IDEs and extensions.
+
+## Relevant Links
+
+### Python Installation
+- [Anaconda](https://www.anaconda.com/) 
+- [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
+
+### Package Managers
+- [pip](https://pypi.org/project/pip/) 
+- [conda](https://docs.conda.io/en/latest/)
+
+## IDEs
+- [PyCharm](https://www.jetbrains.com/pycharm/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+
+## Virtual Environment Managers
+- [virtualenv](https://virtualenv.pypa.io/en/latest/)
+- [With conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+
+## Jupyter Notebook
+- [Jupyter Notebook](https://jupyter.org/)
+- [google COLAB](https://colab.research.google.com/)
