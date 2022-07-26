@@ -39,11 +39,13 @@ There are many IDEs that you can use for Python programming, we recommend the fo
 Both *Pycharm* and *Visual Studio Code* graphical interfaces are very similar graphical interfaces.
 
 ![PyCharm](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/pycharm.png)
+**PyCharm**
 
+**PyCharm**
 
 ![Visual Studio Code](https://github.com/rmsouza01/AI2-Lab/blob/main/Figures/Wiki/vscode.png)
 
-
+**Visual Studio Code**
 
 
 
