@@ -33,7 +33,7 @@ An integrated development environment (IDE) is a software application that provi
 
 There are many IDEs that you can use for Python programming, we recommend the following two options below:
 
-- [PyCharm](https://www.jetbrains.com/pycharm/): A powerful, multiplatform Python IDE (*Integrated Development Environment*). As an UCalgary student, you can get a free license! PyCharm was designed for coding in Python.
+- [PyCharm](https://www.jetbrains.com/pycharm/): A powerful, multiplatform Python IDE. As an UCalgary student, you can get a free license! PyCharm was designed for coding in Python.
 - [Visual Studio Code](https://code.visualstudio.com/): Another powerful, multiplatform IDE with a rich set of extensions, including a Python extension. It is recommended if you will be dealing with projects across multiple programming languages.
 
 Both *Pycharm* and *Visual Studio Code* graphical interfaces are very similar graphical interfaces.
