@@ -1,4 +1,4 @@
-#Interesting materials/links to check:
+# Interesting materials/links to check:
 
 - [The Linux Command Line](https://linuxcommand.org/tlcl.php): An awesome freely available book about using the command line.
 - [PyCharm](https://www.jetbrains.com/pycharm/): A powerful Python IDE (*Integrated Development Environment*). Students can get a free license!
